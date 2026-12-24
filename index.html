@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flutter Exam IDE</title>
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="topbar-title">Flutter Exam IDE</div>
+        <div class="topbar-actions">
+          <button id="btn-run" class="btn primary" disabled>Run</button>
+          <button id="btn-reload" class="btn" disabled>Hot Reload</button>
+          <button id="btn-restart" class="btn" disabled>Hot Restart</button>
+          <button id="btn-stop" class="btn" disabled>Stop</button>
+        </div>
+      </header>
+      <main class="workspace">
+        <div id="vscode-container" class="vscode-pane"></div>
+        <div id="preview-pane" class="preview-pane">
+          <div class="preview-header">
+            <span>Flutter Preview</span>
+            <span id="preview-status" class="preview-status">Loading...</span>
+          </div>
+          <div id="preview-host" class="preview-host">
+            Click Run to compile &amp; preview Flutter Web.
+          </div>
+          <div class="console-header">Console</div>
+          <div id="console-host" class="console-host"></div>
+        </div>
+      </main>
+    </div>
+    <script src="/dartpad_bridge.js" defer></script>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

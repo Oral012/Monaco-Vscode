@@ -1,0 +1,32 @@
+{
+  "name": "monaco-vscode-poc",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3003",
+    "build": "tsc && vite build",
+    "preview": "vite preview --port 3003"
+  },
+  "dependencies": {
+    "@codingame/monaco-vscode-api": "^41.0.0",
+    "@codingame/monaco-vscode-explorer-service-override": "^41.0.0",
+    "@codingame/monaco-vscode-files-service-override": "^41.0.0",
+    "@codingame/monaco-vscode-keybindings-service-override": "^41.0.0",
+    "@codingame/monaco-vscode-lifecycle-service-override": "^41.0.0",
+    "@codingame/monaco-vscode-localization-service-override": "^41.0.0",
+    "@codingame/monaco-vscode-textmate-service-override": "^41.0.0",
+    "@codingame/monaco-vscode-theme-defaults-default-extension": "^41.0.0",
+    "@codingame/monaco-vscode-views-service-override": "^41.0.0",
+    "monaco-languageclient": "^11.1.0",
+    "vscode": "npm:@codingame/monaco-vscode-extension-api@^41.0.0"
+  },
+  "devDependencies": {
+    "@codingame/esbuild-import-meta-url-plugin": "^1.0.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  },
+  "overrides": {
+    "monaco-editor": "npm:@codingame/monaco-vscode-editor-api@^41.0.0"
+  }
+}

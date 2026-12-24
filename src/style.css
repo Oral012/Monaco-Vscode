@@ -1,0 +1,209 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #1e1e1e;
+  color: #cccccc;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13px;
+}
+
+.shell {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 38px;
+  padding: 0 12px;
+  background: #252526;
+  border-bottom: 1px solid #333333;
+  flex-shrink: 0;
+}
+
+.topbar-title {
+  font-weight: 600;
+  color: #e0e0e0;
+}
+
+.topbar-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  padding: 4px 12px;
+  border: 1px solid #3c3c3c;
+  border-radius: 4px;
+  background: #2d2d2d;
+  color: #e0e0e0;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn.primary {
+  background: #0e639c;
+  border-color: #1177bb;
+  color: #ffffff;
+}
+
+.workspace {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}
+
+.vscode-pane {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.vscode-pane > div,
+#workbench-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+#workbench-top {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}
+
+#sidebarDiv {
+  display: flex;
+  height: 100%;
+  flex-shrink: 0;
+}
+
+#activityBar {
+  display: none !important;
+  width: 0;
+  height: 100%;
+}
+
+#sidebar {
+  width: 240px;
+  height: 100%;
+}
+
+#editorsDiv {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  position: relative;
+}
+
+#editors {
+  width: 100%;
+  height: 100%;
+}
+
+#panel {
+  display: none;
+  height: 180px;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+#statusBar {
+  display: none;
+  height: 22px;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.preview-pane {
+  width: 380px;
+  min-width: 240px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid #333333;
+  background: #1e1e1e;
+}
+
+.preview-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 34px;
+  padding: 0 10px;
+  background: #252526;
+  border-bottom: 1px solid #333333;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.preview-status {
+  text-transform: none;
+  font-weight: 400;
+  color: #9cdcfe;
+}
+
+.preview-host {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888888;
+  position: relative;
+  overflow: hidden;
+}
+
+.preview-host iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.console-header {
+  height: 28px;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  background: #252526;
+  border-top: 1px solid #333333;
+  border-bottom: 1px solid #333333;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.console-host {
+  height: 160px;
+  overflow: auto;
+  padding: 6px 10px;
+  font-family: monospace;
+  font-size: 12px;
+  background: #1a1a1a;
+  color: #cccccc;
+  white-space: pre-wrap;
+}
